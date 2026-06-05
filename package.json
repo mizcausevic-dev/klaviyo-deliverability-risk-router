@@ -1,0 +1,23 @@
+{
+  "name": "klaviyo-deliverability-risk-router",
+  "version": "1.0.0",
+  "description": "Klaviyo Deliverability Risk Router turns Klaviyo signals into board-ready risk, savings, and investment decisions.",
+  "type": "module",
+  "license": "MIT",
+  "author": "mizcausevic-dev",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mizcausevic-dev/klaviyo-deliverability-risk-router.git"
+  },
+  "keywords": ["klaviyo","lifecycle-revenue-governance","kinetic-gain","executive-intelligence","risk-scoring"],
+  "bin": {
+    "klaviyo-deliverability-risk-router": "src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/cli.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
